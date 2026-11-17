@@ -1,0 +1,13 @@
+# Segredos e configuração local (a chave da API fica aqui!)
+.env
+
+# Ambiente Python
+.venv/
+__pycache__/
+*.pyc
+
+# Logs, capturas de telemetria e gravações de voz
+logs/
+
+# PDF da spec (o texto está em docs/)
+*.pdf
