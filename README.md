@@ -12,7 +12,7 @@
 ## Como funciona
 
 ```mermaid
-flowchart Tb
+flowchart TB
     A[🎮 F1 25 no Xbox] -- telemetria UDP --> B[💻 PC com Python]
     C[🕹️ Botão Y no G920] -- push-to-talk --> B
     D[🎧 Microfone] -- sua pergunta --> E[faster-whisper]
