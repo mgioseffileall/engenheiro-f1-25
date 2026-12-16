@@ -1,7 +1,4 @@
-[engenheiro-f1-25_README.md](https://github.com/user-attachments/files/36418975/engenheiro-f1-25_README.md)
-<div align="center">
-
-![Engenheiro de Corrida com IA](docs/banner.png)
+![Engenheiro de Corrida com IA](docs/Banner.png)
 
 **Um rádio de equipe de verdade para o F1 25: você aperta um botão no volante, pergunta por voz e o engenheiro responde com base na telemetria da sua corrida.**
 
